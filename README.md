@@ -1,33 +1,29 @@
-# Sang-Hyun Seong — Personal Site
+# Accounting Meets AI — Sang-Hyun Seong
 
-**Accounting meets AI.** Source for my personal portfolio site.
+Source for my portfolio landing page.
 
-🔗 **Live:** [sanghyun-s.github.io](https://sanghyun-s.github.io)
+**Live:** [sanghyun-s.github.io](https://sanghyun-s.github.io)
 
----
+## What this is
 
-### What this is
+A one-page introduction to three accounting workflow applications. Each organizes evidence, context, or priorities and leaves the judgment to the reviewer.
 
-A one-page portfolio for my **self-directed, five-app "Accounting Meets AI" project** — AI-powered tools built from real accounting pain points, two deployed and live today.
+| Application | Workflow problem | Live | Source |
+|---|---|---|---|
+| **PREPARE** | Finding, classifying, and totaling vendor payments across statement PDFs before 1099 review | [Open](https://prepare-recon.onrender.com/) | [Repo](https://github.com/sanghyun-s/PREPARE) |
+| **CASSIA** | Follow-up questions that span accounting records, IRS guidance, uploaded files, and saved findings | [Open](https://cassia-utwt.onrender.com/) | [Repo](https://github.com/sanghyun-s/cassia) |
+| **LUCENT** | Deciding which general-ledger entries to review first, and what evidence to request | [Open](https://lucent-frontend.onrender.com/) | [Repo](https://github.com/sanghyun-s/lucent-pre-audit-review-packet) |
 
-### The portfolio
+All three are prototypes validated on synthetic data. The implementation was AI-assisted; the problem definitions, accounting logic, scope, test scenarios, and product decisions are mine.
 
-| App | What it does | Status |
-|-----|--------------|--------|
-| **PREPARE** | Reconciliation prep engine — statement PDFs → review-ready 1099 pre-reconciliation workbooks | Deployed · Live |
-| **CASSIA** | Chat-based accounting support workspace (RAG + Text-to-SQL + recall) | Deployed · Live |
-| **LUCENT** | Pre-audit review packet for general ledgers (ML + audit logic + validated memos) | Built · Deploying |
-| **IRS Form Processor** | Guided 1099/W-9 preparation & review workspace | In design |
-| **Tax Schedule Classifier** | Vendor/GL → Schedule C/E/F line-item candidates | In design |
+## Files
 
-All five converge into **TAU**, a single hub — where the portfolio finishes.
+- `index.html` — the page (HTML and CSS in one file, no build step)
+- `assets/` — application screenshots (WebP)
+- `preview.png` — link-preview image (1200 × 630)
 
-### Built with
+Served with GitHub Pages.
 
-`HTML` · `CSS` · vanilla `JS` — a single self-contained `index.html`, no build step. Served via GitHub Pages.
+## Contact
 
-### Background
-
-Accounting professional · M.S. Business Analytics candidate, Baruch College (CUNY) · former staff accountant.
-
-📫 [LinkedIn](https://www.linkedin.com/in/sam-seong/) · [GitHub](https://github.com/sanghyun-s)
+[LinkedIn](https://www.linkedin.com/in/sam-seong/) · [GitHub](https://github.com/sanghyun-s)
